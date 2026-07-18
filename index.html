@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX TRACK | The Ultimate Racing Experience</title>
+  <meta name="description" content="Push your limits on the ultimate high-performance asphalt circuit. Master the speed, corners, and elevations of Apex Track.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fixed Immersive Video Background -->
+  <div class="video-viewport">
+    <video class="video-element" src="VIDEO-SMOOTH.mp4#t=2.2" autoplay playsinline muted loop preload="auto"></video>
+    <div class="video-overlay-scrim"></div>
+  </div>
+
+  <!-- Main Floating Glass Container (Matching reference design) -->
+  <div class="app-wrapper">
+
+    <!-- Navigation -->
+    <header class="nav-header">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: skewX(-20deg); margin-right: 0.5rem; display: inline-block; vertical-align: middle;">
+            <rect x="2" y="4" width="4" height="16" fill="var(--accent)" />
+            <rect x="9" y="4" width="4" height="16" fill="var(--text-primary)" />
+            <rect x="16" y="4" width="4" height="16" fill="var(--text-secondary)" />
+          </svg>
+          APEX<span>TRACK</span>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#" class="nav-link active-cta">Home</a></li>
+          <li><a href="#" class="nav-link">The Track</a></li>
+          <li><a href="#specs" class="nav-link">Specs</a></li>
+          <li><a href="#experiences" class="nav-link">Book Session</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Scroll Container for Scrub Triggering -->
+    <div class="scroll-container">
+    
+    <!-- Hero Scroll-Budget Section -->
+    <div class="scroll-budget">
+      <div class="overlays-wrapper">
+        
+        <!-- Scene 1: Intro -->
+        <div class="scene active" id="scene-1">
+          <div class="container">
+            <div class="scene-content" style="max-width: 100%;">
+              <h1 class="scene-title" style="margin-bottom: 0.5rem; text-transform: none;">Ready to race?</h1>
+              <p class="scene-desc" style="margin-bottom: 2rem; font-size: 1.15rem; max-width: 60ch;">Every curve. Every straight. Every split second. Push your limits on the ultimate high-performance asphalt circuit.</p>
+              
+              <!-- Hero Stats Strip & CTA -->
+              <div class="hero-stats-strip">
+                <div class="hero-stat-item">
+                  <span class="hero-stat-label">Track Length</span>
+                  <span class="hero-stat-val">4.8 km</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                  <span class="hero-stat-label">Corners</span>
+                  <span class="hero-stat-val">16 Turns</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                  <span class="hero-stat-label">Elevation Change</span>
+                  <span class="hero-stat-val">45 m</span>
+                </div>
+              </div>
+
+              <button class="hero-cta-btn" onclick="document.getElementById('experiences').scrollIntoView({behavior: 'smooth'})">
+                BOOK A SESSION
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 2: High Speed Spec -->
+        <div class="scene" id="scene-2">
+          <div class="container">
+            <div class="scene-content">
+              <h2 class="scene-title" style="text-transform: none;">Designed<br>for speed</h2>
+              <p class="scene-desc">A state-of-the-art racetrack engineered for heavy braking zones, dramatic elevation changes, and maximum aerodynamic efficiency.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 3: Action CTA -->
+        <div class="scene" id="scene-3">
+          <div class="container">
+            <div class="scene-content">
+              <h2 class="scene-title" style="text-transform: none;">Unleash<br>the power</h2>
+              <p class="scene-desc">Secure your slot today and experience raw motorsport engineering the way it was meant to be felt.</p>
+              <button class="nav-cta" onclick="document.getElementById('experiences').scrollIntoView({behavior: 'smooth'})">BOOK A SESSION</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Section 2: Detailed Specs (Bento Grid) -->
+    <!-- Section 2: Detailed Specs (Bento Grid) -->
+    <section class="content-section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-wrapper">
+            <span class="section-subtitle">TELEMETRY DATA</span>
+            <h2 class="section-title">CIRCUIT <span>SPECIFICATIONS</span></h2>
+          </div>
+          <p class="section-desc-text">Explore the physical parameters of the Apex Track. Designed to challenge the world's most capable supercars.</p>
+          <div class="section-divider-line"></div>
+        </div>
+        
+        <div class="bento-grid">
+          
+          <!-- Cell 1: Large Visual Cell (Steering Wheel) -->
+          <div class="bento-cell bento-cell-large visual-cell">
+            <div class="visual-bg" style="background-image: url('image.png');"></div>
+            <div class="visual-overlay"></div>
+            <div class="visual-content">
+              <span class="bento-cell-tag">DESIGN PHILOSOPHY</span>
+              <div>
+                <h3 class="bento-cell-title">CARBON SCAPE</h3>
+                <p class="bento-cell-desc" style="max-width: 55ch; margin-bottom: 0;">An aggressive layout carved into the natural topography to deliver maximum physical feedback and adrenaline-fueled elevations.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Cell 2: Small Text Cell (Circuit Length) -->
+          <div class="bento-cell bento-cell-small telemetry-card">
+            <div class="telemetry-corner top-left"></div>
+            <div class="telemetry-corner top-right"></div>
+            <div class="telemetry-corner bottom-left"></div>
+            <div class="telemetry-corner bottom-right"></div>
+            
+            <div class="bento-cell-header">
+              <span class="bento-cell-tag">CIRCUIT LENGTH</span>
+              <svg class="bento-svg-icon" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 20C40 20 20 5 50 5C80 5 60 35 90 35" stroke="rgba(255, 255, 255, 0.08)" stroke-width="2" stroke-linecap="round" />
+                <path d="M10 20C40 20 20 5 50 5C80 5 60 35 90 35" stroke="url(#red-glow)" stroke-width="2" stroke-dasharray="120" stroke-dashoffset="120" stroke-linecap="round" class="animated-circuit-path" />
+                <defs>
+                  <linearGradient id="red-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="var(--accent)" />
+                    <stop offset="100%" stop-color="#ff5f56" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            
+            <div>
+              <h3 class="highlight-val">4.8 <span class="unit">KM</span></h3>
+              <p class="bento-cell-desc" style="margin-bottom: 0;">Three high-speed straights and wide overtaking zones built for aerodynamic loading.</p>
+            </div>
+          </div>
+          
+          <!-- Cell 3: Small Text Cell (Total Corners) -->
+          <div class="bento-cell bento-cell-small telemetry-card">
+            <div class="telemetry-corner top-left"></div>
+            <div class="telemetry-corner top-right"></div>
+            <div class="telemetry-corner bottom-left"></div>
+            <div class="telemetry-corner bottom-right"></div>
+            
+            <div class="bento-cell-header">
+              <span class="bento-cell-tag">TOTAL CORNERS</span>
+              <svg class="bento-svg-icon" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 30 L45 10 L55 10 L90 30" stroke="rgba(255, 255, 255, 0.08)" stroke-width="3" stroke-linecap="round" />
+                <circle cx="50" cy="10" r="3.5" fill="var(--accent)" class="apex-glow" />
+                <path d="M50 10 L50 22" stroke="var(--accent)" stroke-width="1" stroke-dasharray="2 2" />
+              </svg>
+            </div>
+            
+            <div>
+              <h3 class="highlight-val">16 <span class="unit">TURNS</span></h3>
+              <p class="bento-cell-desc" style="margin-bottom: 0;">10 lefts and 6 rights of varying speeds, severe cambers, and blind apexes.</p>
+            </div>
+          </div>
+          
+          <!-- Cell 4: Large Visual Cell (Track Curve) -->
+          <div class="bento-cell bento-cell-large visual-cell">
+            <div class="visual-bg" style="background-image: url('PHOTO-2026-07-09-21-24-03.jpg');"></div>
+            <div class="visual-overlay"></div>
+            <div class="visual-content">
+              <span class="bento-cell-tag">PERFORMANCE LIMIT</span>
+              <div>
+                <h3 class="bento-cell-title">220 <span class="unit">MPH</span></h3>
+                <p class="bento-cell-desc" style="max-width: 55ch; margin-bottom: 0;">Aerodynamic stability and braking systems tested to the limit at the end of the 1.2 km main straight.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Cinematic Gallery -->
+    <section class="content-section" id="gallery">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-title-wrapper">
+            <span class="section-subtitle">VISUAL CAPTURES</span>
+            <h2 class="section-title">THE TRACK <span>DAY LIFE</span></h2>
+          </div>
+          <p class="section-desc-text">Raw speed, focus, and engineering precision. A visual log of high-performance track days at Apex Track.</p>
+          <div class="section-divider-line"></div>
+        </div>
+
+        <div class="gallery-accordion">
+          
+          <!-- Gallery Item 1 (Supercar drifting) -->
+          <div class="gallery-stripe">
+            <div class="gallery-img" style="background-image: url('supercar_action_shot.png');"></div>
+            <div class="viewfinder-overlay">
+              <span class="rec-dot">REC</span>
+              <div class="focus-bracket top-left"></div>
+              <div class="focus-bracket top-right"></div>
+              <div class="focus-bracket bottom-left"></div>
+              <div class="focus-bracket bottom-right"></div>
+              <div class="viewfinder-meta">
+                <span>ISO 400</span>
+                <span>1/1000s</span>
+                <span>f/2.8</span>
+              </div>
+            </div>
+            
+            <div class="collapsed-title">
+              <span class="stripe-num">01</span>
+              <span class="stripe-label">APEX DRIFT</span>
+            </div>
+
+            <div class="expanded-caption">
+              <span class="img-tag">LIMIT TESTING</span>
+              <h4 class="img-title">Sector 2 Apex Drift</h4>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 (Steering Wheel Cockpit) -->
+          <div class="gallery-stripe">
+            <div class="gallery-img" style="background-image: url('image.png');"></div>
+            <div class="viewfinder-overlay">
+              <span class="rec-dot">REC</span>
+              <div class="focus-bracket top-left"></div>
+              <div class="focus-bracket top-right"></div>
+              <div class="focus-bracket bottom-left"></div>
+              <div class="focus-bracket bottom-right"></div>
+              <div class="viewfinder-meta">
+                <span>ISO 100</span>
+                <span>1/250s</span>
+                <span>f/4.0</span>
+              </div>
+            </div>
+            
+            <div class="collapsed-title">
+              <span class="stripe-num">02</span>
+              <span class="stripe-label">GT3 COCKPIT</span>
+            </div>
+
+            <div class="expanded-caption">
+              <span class="img-tag">COCKPIT DATA</span>
+              <h4 class="img-title">GT3 Telemetry Control</h4>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 (Driver in Pit Lane) -->
+          <div class="gallery-stripe">
+            <div class="gallery-img" style="background-image: url('pit_lane_driver.png');"></div>
+            <div class="viewfinder-overlay">
+              <span class="rec-dot">REC</span>
+              <div class="focus-bracket top-left"></div>
+              <div class="focus-bracket top-right"></div>
+              <div class="focus-bracket bottom-left"></div>
+              <div class="focus-bracket bottom-right"></div>
+              <div class="viewfinder-meta">
+                <span>ISO 800</span>
+                <span>1/500s</span>
+                <span>f/1.8</span>
+              </div>
+            </div>
+            
+            <div class="collapsed-title">
+              <span class="stripe-num">03</span>
+              <span class="stripe-label">PIT READY</span>
+            </div>
+
+            <div class="expanded-caption">
+              <span class="img-tag">DRIVER READY</span>
+              <h4 class="img-title">Garage 06 Pre-flight</h4>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4 (Paddock building) -->
+          <div class="gallery-stripe">
+            <div class="gallery-img" style="background-image: url('racetrack_paddock.png');"></div>
+            <div class="viewfinder-overlay">
+              <span class="rec-dot">REC</span>
+              <div class="focus-bracket top-left"></div>
+              <div class="focus-bracket top-right"></div>
+              <div class="focus-bracket bottom-left"></div>
+              <div class="focus-bracket bottom-right"></div>
+              <div class="viewfinder-meta">
+                <span>ISO 1600</span>
+                <span>1/125s</span>
+                <span>f/2.0</span>
+              </div>
+            </div>
+            
+            <div class="collapsed-title">
+              <span class="stripe-num">04</span>
+              <span class="stripe-label">PADDOCK CLUB</span>
+            </div>
+
+            <div class="expanded-caption">
+              <span class="img-tag">PADDOCK CLUB</span>
+              <h4 class="img-title">Night Lap Paddock Lounge</h4>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5 (Track curve photo) -->
+          <div class="gallery-stripe">
+            <div class="gallery-img" style="background-image: url('PHOTO-2026-07-09-21-24-03.jpg');"></div>
+            <div class="viewfinder-overlay">
+              <span class="rec-dot">REC</span>
+              <div class="focus-bracket top-left"></div>
+              <div class="focus-bracket top-right"></div>
+              <div class="focus-bracket bottom-left"></div>
+              <div class="focus-bracket bottom-right"></div>
+              <div class="viewfinder-meta">
+                <span>ISO 200</span>
+                <span>1/800s</span>
+                <span>f/3.5</span>
+              </div>
+            </div>
+            
+            <div class="collapsed-title">
+              <span class="stripe-num">05</span>
+              <span class="stripe-label">TRACK LAYOUT</span>
+            </div>
+
+            <div class="expanded-caption">
+              <span class="img-tag">TRACK GEOMETRY</span>
+              <h4 class="img-title">Elevations of Sector 3</h4>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 5: Events Chronological Timeline -->
+    <section class="content-section" id="events">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-title-wrapper">
+            <span class="section-subtitle">RACING CALENDAR</span>
+            <h2 class="section-title">UPCOMING <span>EVENTS</span></h2>
+          </div>
+          <p class="section-desc-text">Secure your booking for our scheduled track challenges, academy evaluations, and night events.</p>
+          <div class="section-divider-line"></div>
+        </div>
+
+        <div class="timeline-container">
+          
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date-block">
+              <span class="date-day">25</span>
+              <span class="date-month">JULY</span>
+              <span class="date-time">08:00 AM</span>
+            </div>
+            <div class="timeline-content-block telemetry-card highlighted-card">
+              <div class="highlight-glow"></div>
+              <div class="telemetry-corner top-left"></div>
+              <div class="telemetry-corner top-right"></div>
+              <div class="telemetry-corner bottom-left"></div>
+              <div class="telemetry-corner bottom-right"></div>
+              
+              <div class="event-header">
+                <span class="event-badge text-accent">MEMBERS CHALLENGE</span>
+                <span class="event-difficulty">DIFFICULTY: 7.2/10</span>
+              </div>
+              <h3 class="event-name">APEX TIME TRIAL</h3>
+              <p class="event-desc">An open track time trial format focused on Sector 1 and 2 telemetry mapping. Features digital transponder tracking and pro driver advice.</p>
+              
+              <div class="event-telemetry">
+                <div class="telemetry-spec">
+                  <span class="spec-label">SECTOR FOCUS</span>
+                  <span class="spec-val text-white">S1 & S2</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">AVG TEMP</span>
+                  <span class="spec-val text-white">24° C</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">SLOTS LEFT</span>
+                  <span class="spec-val text-accent">08 / 30</span>
+                </div>
+              </div>
+              
+              <button class="event-cta-btn active-btn" onclick="alert('APEX TIME TRIAL registration confirmed! Transponder channel synced.');">BOOK A SESSION</button>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date-block">
+              <span class="date-day">12</span>
+              <span class="date-month">AUG</span>
+              <span class="date-time">09:00 AM</span>
+            </div>
+            <div class="timeline-content-block telemetry-card highlighted-card">
+              <div class="highlight-glow"></div>
+              <div class="telemetry-corner top-left"></div>
+              <div class="telemetry-corner top-right"></div>
+              <div class="telemetry-corner bottom-left"></div>
+              <div class="telemetry-corner bottom-right"></div>
+              
+              <div class="event-header">
+                <span class="event-badge text-accent">ACADEMY PROGRAM</span>
+                <span class="event-difficulty">DIFFICULTY: 8.8/10</span>
+              </div>
+              <h3 class="event-name">GT3 LICENSING TRIAL</h3>
+              <p class="event-desc">Evaluations for our official performance license. Features 1-on-1 cockpit coaching, detailed skidpan throttle checks, and telemetry video reviews.</p>
+              
+              <div class="event-telemetry">
+                <div class="telemetry-spec">
+                  <span class="spec-label">SECTOR FOCUS</span>
+                  <span class="spec-val text-white">ALL SECTORS</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">AVG TEMP</span>
+                  <span class="spec-val text-white">22° C</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">SLOTS LEFT</span>
+                  <span class="spec-val text-accent">04 / 12</span>
+                </div>
+              </div>
+              
+              <button class="event-cta-btn active-btn" onclick="alert('GT3 LICENSING TRIAL registration confirmed! Simulator briefing scheduled.');">BOOK A SESSION</button>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date-block">
+              <span class="date-day">05</span>
+              <span class="date-month">SEPT</span>
+              <span class="date-time">07:00 PM</span>
+            </div>
+            <div class="timeline-content-block telemetry-card highlighted-card">
+              <div class="highlight-glow"></div>
+              <div class="telemetry-corner top-left"></div>
+              <div class="telemetry-corner top-right"></div>
+              <div class="telemetry-corner bottom-left"></div>
+              <div class="telemetry-corner bottom-right"></div>
+              
+              <div class="event-header">
+                <span class="event-badge text-accent">VIP EXPERIENCE · NIGHT RUN</span>
+                <span class="event-difficulty">DIFFICULTY: 9.2/10</span>
+              </div>
+              <h3 class="event-name">FLOODLIT LAP CARNIVAL</h3>
+              <p class="event-desc">Experience raw speed under the high-intensity floodlights of the Apex circuit. Includes paddock lounge access, DJ set, and premium catering.</p>
+              
+              <div class="event-telemetry">
+                <div class="telemetry-spec">
+                  <span class="spec-label">SECTOR FOCUS</span>
+                  <span class="spec-val text-white">FULL LAP</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">LIGHTING</span>
+                  <span class="spec-val text-white">FLOODLIT</span>
+                </div>
+                <div class="telemetry-spec">
+                  <span class="spec-label">SLOTS LEFT</span>
+                  <span class="spec-val text-accent">11 / 50</span>
+                </div>
+              </div>
+              
+              <button class="event-cta-btn active-btn" onclick="alert('FLOODLIT LAP CARNIVAL reservation complete! VIP guest pass sent.');">BOOK A SESSION</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Track Experiences -->
+    <section class="content-section" id="experiences">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-title-wrapper">
+            <span class="section-subtitle">PERFORMANCE PACKAGES</span>
+            <h2 class="section-title">CHOOSE YOUR <span>EXPERIENCE</span></h2>
+          </div>
+          <p class="section-desc-text">Select your entry point into elite motorsport. Access professional coaching, state-of-the-art telemetry, and a world-class supercar fleet.</p>
+          <div class="section-divider-line"></div>
+        </div>
+
+        <div class="experience-grid">
+
+          <!-- Card 1: Track Pass -->
+          <div class="experience-card telemetry-card">
+            <div class="telemetry-corner top-left"></div>
+            <div class="telemetry-corner top-right"></div>
+            <div class="telemetry-corner bottom-left"></div>
+            <div class="telemetry-corner bottom-right"></div>
+            
+            <div class="card-header-block">
+              <span class="card-tier">TIER 01</span>
+              <h3 class="card-name">TRACK PASS</h3>
+            </div>
+            
+            <div class="card-pricing">
+              <span class="price-val">$350</span>
+              <span class="price-unit">/ DAY</span>
+            </div>
+
+            <div class="card-body-block">
+              <p class="card-intro">Bring your own machine and test its limits on our high-performance asphalt circuit.</p>
+              <ul class="card-features">
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Open pit lane access (8 hours)
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Live transponder telemetry
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Paddock & lounge access
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Helmet & safety gear rental
+                </li>
+              </ul>
+            </div>
+
+            <button class="experience-btn" onclick="alert('TRACK PASS activated! Your transponder ID is APX-101. Paddock credentials generated.');">BOOK A SESSION</button>
+          </div>
+
+          <!-- Card 2: Supercar Rental (Highlighted) -->
+          <div class="experience-card telemetry-card highlighted-card">
+            <div class="highlight-glow"></div>
+            <div class="telemetry-corner top-left"></div>
+            <div class="telemetry-corner top-right"></div>
+            <div class="telemetry-corner bottom-left"></div>
+            <div class="telemetry-corner bottom-right"></div>
+            
+            <div class="card-header-block">
+              <span class="card-tier text-accent">TIER 02 · RECOMMENDED</span>
+              <h3 class="card-name">SUPERCAR FLEET</h3>
+            </div>
+            
+            <div class="card-pricing">
+              <span class="price-val">$950</span>
+              <span class="price-unit">/ SESSION</span>
+            </div>
+
+            <div class="card-body-block">
+              <p class="card-intro">Select from our track-prepared fleet including McLaren 720S, Porsche 911 GT3 RS, or Ferrari 296 GTB.</p>
+              <ul class="card-features">
+                <li>
+                  <svg class="feature-check text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  5 hot laps in chosen supercar
+                </li>
+                <li>
+                  <svg class="feature-check text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  1-on-1 professional co-driver
+                </li>
+                <li>
+                  <svg class="feature-check text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Full telemetry & video package
+                </li>
+                <li>
+                  <svg class="feature-check text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Pre-drive racing simulator prep
+                </li>
+              </ul>
+            </div>
+
+            <button class="experience-btn active-btn" onclick="alert('SUPERCAR FLEET reserved! Porsche/Ferrari hot-lap calibration loaded in Garage 06.');">BOOK A SESSION</button>
+          </div>
+
+          <!-- Card 3: Racing Academy -->
+          <div class="experience-card telemetry-card">
+            <div class="telemetry-corner top-left"></div>
+            <div class="telemetry-corner top-right"></div>
+            <div class="telemetry-corner bottom-left"></div>
+            <div class="telemetry-corner bottom-right"></div>
+            
+            <div class="card-header-block">
+              <span class="card-tier">TIER 03</span>
+              <h3 class="card-name">RACING ACADEMY</h3>
+            </div>
+            
+            <div class="card-pricing">
+              <span class="price-val">$1,800</span>
+              <span class="price-unit">/ DAY</span>
+            </div>
+
+            <div class="card-body-block">
+              <p class="card-intro">Master performance driving. Receive advanced coaching to acquire your racing license.</p>
+              <ul class="card-features">
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Full day 1-on-1 private coach
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Skidpan and throttle control clinic
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Post-session data & overlay review
+                </li>
+                <li>
+                  <svg class="feature-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Official track license accreditation
+                </li>
+              </ul>
+            </div>
+
+            <button class="experience-btn" onclick="alert('RACING ACADEMY booking requested! Pro coach scheduled. Check email for details.');">BOOK A SESSION</button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+      <!-- Background low opacity car image -->
+      <div class="footer-car-bg"></div>
+      <div class="footer-overlay-gradient"></div>
+
+      <!-- Stylized running car background silhouette anim -->
+      <div class="running-car-container">
+        <svg class="running-car-svg" viewBox="0 0 200 60" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <!-- Car Body Silhouette -->
+          <path d="M10 45 L30 45 C32 40, 48 40, 50 45 L150 45 C152 40, 168 40, 170 45 L190 45 L188 41 L175 40 L160 30 L110 22 L75 22 L50 28 L35 38 L15 40 Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Rear Spoiler/Wing -->
+          <path d="M22 40 L12 28 L28 28 L24 40" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Front Splitter -->
+          <path d="M188 45 L196 45 L194 47 Z" fill="currentColor"/>
+          <!-- Wheel Arches / Tires -->
+          <circle cx="40" cy="45" r="9" stroke-width="1.5"/>
+          <circle cx="40" cy="45" r="4" fill="currentColor"/>
+          <circle cx="160" cy="45" r="9" stroke-width="1.5"/>
+          <circle cx="160" cy="45" r="4" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-left-block">
+          <div class="footer-logo">APEXTRACK</div>
+          <div class="track-status-widget">
+            <span class="status-indicator"></span>
+            <span class="status-label">TRACK STATE: ACTIVE</span>
+          </div>
+          <p class="footer-copyright-text">&copy; 2026 APEX TRACK. ALL RIGHTS RESERVED.</p>
+        </div>
+
+        <div class="footer-right-block">
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+            </a>
+            <a href="#" aria-label="X (formerly Twitter)">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z M4 20l6.768 -6.768 M20 4l-6.768 6.768"></path></svg>
+            </a>
+          </div>
+
+          <div class="footer-legal-links">
+            <a href="#">Privacy Policy</a>
+            <span class="legal-divider">/</span>
+            <a href="#">Terms of Use</a>
+            <span class="legal-divider">/</span>
+            <a href="#">Track Rules</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+  <!-- GSAP Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Custom Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
