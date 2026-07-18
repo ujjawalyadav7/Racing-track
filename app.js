@@ -7,7 +7,7 @@ const scenes = document.querySelectorAll(".scene");
 // Check for reduced motion preference
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const START_TIME = 2.5;
+const START_TIME = 2.2;
 
 if (prefersReducedMotion) {
   // If reduced motion is preferred, let the video loop starting from START_TIM
