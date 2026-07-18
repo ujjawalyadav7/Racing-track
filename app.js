@@ -7,10 +7,10 @@ const scenes = document.querySelectorAll(".scene");
 // Check for reduced motion preference
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const START_TIME = 2.2;
+const START_TIME = 2.5;
 
 if (prefersReducedMotion) {
-  // If reduced motion is preferred, let the video loop starting from START_TIME
+  // If reduced motion is preferred, let the video loop starting from START_TIM
   video.currentTime = START_TIME;
   video.play().catch(err => console.log("Video auto-play blocked or failed:", err));
   video.addEventListener("timeupdate", () => {
@@ -70,21 +70,21 @@ function initImmersiveScroll() {
 
     // Scene 1: Starts fully visible, fades out
     sceneTl.to("#scene-1", { opacity: 0, y: -40, ease: "power1.inOut" }, 0.0)
-           .to("#scene-1", { pointerEvents: "none" }, 0.1);
+      .to("#scene-1", { pointerEvents: "none" }, 0.1);
 
     // Scene 2: Fades in, holds, then fades out
-    sceneTl.fromTo("#scene-2", 
+    sceneTl.fromTo("#scene-2",
       { opacity: 0, y: 40, pointerEvents: "none" },
-      { opacity: 1, y: 0, pointerEvents: "auto", ease: "power1.inOut" }, 
+      { opacity: 1, y: 0, pointerEvents: "auto", ease: "power1.inOut" },
       0.25
     )
-    .to("#scene-2", { opacity: 0, y: -40, ease: "power1.inOut" }, 0.55)
-    .to("#scene-2", { pointerEvents: "none" }, 0.65);
+      .to("#scene-2", { opacity: 0, y: -40, ease: "power1.inOut" }, 0.55)
+      .to("#scene-2", { pointerEvents: "none" }, 0.65);
 
     // Scene 3: Fades in, stays active
-    sceneTl.fromTo("#scene-3", 
+    sceneTl.fromTo("#scene-3",
       { opacity: 0, y: 40, pointerEvents: "none" },
-      { opacity: 1, y: 0, pointerEvents: "auto", ease: "power1.inOut" }, 
+      { opacity: 1, y: 0, pointerEvents: "auto", ease: "power1.inOut" },
       0.8
     );
   }
